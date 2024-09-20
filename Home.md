@@ -2,8 +2,6 @@
 
 ** CygMonit is a port of monit for Windows.**
 
-Find the latest documentation here: 
-
 [Click for Latest Documentation!](https://github.com/kfeina/CygMonit/blob/main/README.md)
 
 [Latest Version - CygMonit 5.34 (x64)](https://github.com/kfeina/CygMonit/releases/download/Monit-5.34.0(x64)-for-Windows/CygMonit_5.34.0_Setup-x64.exe)
